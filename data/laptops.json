@@ -1,0 +1,996 @@
+{
+  "category": "Laptop",
+  "total": 110,
+  "devices": [
+    {
+      "brand": "Apple",
+      "model": "MacBook Pro 16-inch (M4 Pro / M4 Max)",
+      "screenResolution": "3456x2234",
+      "cssViewportWidth": 1728,
+      "cssViewportHeight": 1117,
+      "dpr": 2.0,
+      "ppi": 254
+    },
+    {
+      "brand": "Apple",
+      "model": "MacBook Pro 14-inch (M4 / M4 Pro / M4 Max)",
+      "screenResolution": "3024x1964",
+      "cssViewportWidth": 1512,
+      "cssViewportHeight": 982,
+      "dpr": 2.0,
+      "ppi": 254
+    },
+    {
+      "brand": "Apple",
+      "model": "MacBook Air 15-inch (M4)",
+      "screenResolution": "2880x1864",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 932,
+      "dpr": 2.0,
+      "ppi": 224
+    },
+    {
+      "brand": "Apple",
+      "model": "MacBook Air 13-inch (M4)",
+      "screenResolution": "2560x1664",
+      "cssViewportWidth": 1280,
+      "cssViewportHeight": 832,
+      "dpr": 2.0,
+      "ppi": 224
+    },
+    {
+      "brand": "Apple",
+      "model": "MacBook Pro 16-inch (M3 Pro / M3 Max)",
+      "screenResolution": "3456x2234",
+      "cssViewportWidth": 1728,
+      "cssViewportHeight": 1117,
+      "dpr": 2.0,
+      "ppi": 254
+    },
+    {
+      "brand": "Apple",
+      "model": "MacBook Pro 14-inch (M3 / M3 Pro / M3 Max)",
+      "screenResolution": "3024x1964",
+      "cssViewportWidth": 1512,
+      "cssViewportHeight": 982,
+      "dpr": 2.0,
+      "ppi": 254
+    },
+    {
+      "brand": "Apple",
+      "model": "MacBook Air 15-inch (M3)",
+      "screenResolution": "2880x1864",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 932,
+      "dpr": 2.0,
+      "ppi": 224
+    },
+    {
+      "brand": "Apple",
+      "model": "MacBook Air 13-inch (M3)",
+      "screenResolution": "2560x1664",
+      "cssViewportWidth": 1280,
+      "cssViewportHeight": 832,
+      "dpr": 2.0,
+      "ppi": 224
+    },
+    {
+      "brand": "Apple",
+      "model": "MacBook Air 15-inch (M2)",
+      "screenResolution": "2880x1864",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 932,
+      "dpr": 2.0,
+      "ppi": 224
+    },
+    {
+      "brand": "Apple",
+      "model": "MacBook Air 13-inch (M2)",
+      "screenResolution": "2560x1664",
+      "cssViewportWidth": 1280,
+      "cssViewportHeight": 832,
+      "dpr": 2.0,
+      "ppi": 224
+    },
+    {
+      "brand": "Apple",
+      "model": "MacBook Pro 13-inch (M2)",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1280,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 227
+    },
+    {
+      "brand": "Apple",
+      "model": "MacBook Air 13-inch (M1)",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1280,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 227
+    },
+    {
+      "brand": "Apple",
+      "model": "MacBook Pro 16-inch (M1 Pro / M1 Max)",
+      "screenResolution": "3456x2234",
+      "cssViewportWidth": 1728,
+      "cssViewportHeight": 1117,
+      "dpr": 2.0,
+      "ppi": 254
+    },
+    {
+      "brand": "Apple",
+      "model": "MacBook Pro 14-inch (M1 Pro / M1 Max)",
+      "screenResolution": "3024x1964",
+      "cssViewportWidth": 1512,
+      "cssViewportHeight": 982,
+      "dpr": 2.0,
+      "ppi": 254
+    },
+    {
+      "brand": "Apple",
+      "model": "MacBook Pro 16-inch (Intel 2019)",
+      "screenResolution": "3072x1920",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 2.0,
+      "ppi": 226
+    },
+    {
+      "brand": "Dell",
+      "model": "XPS 16 (9640) OLED 4K+",
+      "screenResolution": "3840x2400",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 2.5,
+      "ppi": 278
+    },
+    {
+      "brand": "Dell",
+      "model": "XPS 16 (9640) FHD+",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 139
+    },
+    {
+      "brand": "Dell",
+      "model": "XPS 14 (9440) OLED 3.2K",
+      "screenResolution": "3200x2000",
+      "cssViewportWidth": 1600,
+      "cssViewportHeight": 1000,
+      "dpr": 2.0,
+      "ppi": 260
+    },
+    {
+      "brand": "Dell",
+      "model": "XPS 14 (9440) FHD+",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 156
+    },
+    {
+      "brand": "Dell",
+      "model": "XPS 13 (9345 / 9340) OLED 3K",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 253
+    },
+    {
+      "brand": "Dell",
+      "model": "XPS 13 (9345 / 9340) FHD+",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 169
+    },
+    {
+      "brand": "Dell",
+      "model": "XPS 15 (9530) OLED 3.5K",
+      "screenResolution": "3456x2160",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 2.25,
+      "ppi": 261
+    },
+    {
+      "brand": "Dell",
+      "model": "Inspiron 16 Plus (7640) 2.5K",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 189
+    },
+    {
+      "brand": "Dell",
+      "model": "Inspiron 15 (3530) FHD",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "Dell",
+      "model": "Inspiron 14 (5440) FHD+",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 162
+    },
+    {
+      "brand": "Dell",
+      "model": "Latitude 7450 (14-inch FHD+)",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 162
+    },
+    {
+      "brand": "Dell",
+      "model": "Latitude 5550 (15.6-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "Dell",
+      "model": "Precision 5690 (16-inch UHD+)",
+      "screenResolution": "3840x2400",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 2.5,
+      "ppi": 283
+    },
+    {
+      "brand": "Dell",
+      "model": "Alienware m18 R2 (18-inch QHD+)",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 168
+    },
+    {
+      "brand": "Dell",
+      "model": "Alienware m16 R2 (16-inch QHD+)",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 189
+    },
+    {
+      "brand": "Dell",
+      "model": "Dell G15 (5530) 15.6-inch FHD",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "Lenovo",
+      "model": "ThinkPad X1 Carbon Gen 12 (2.8K OLED)",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 243
+    },
+    {
+      "brand": "Lenovo",
+      "model": "ThinkPad X1 Carbon Gen 12 (FHD+)",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 162
+    },
+    {
+      "brand": "Lenovo",
+      "model": "ThinkPad X1 2-in-1 Gen 9",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 162
+    },
+    {
+      "brand": "Lenovo",
+      "model": "ThinkPad T14s Gen 5 (14-inch FHD+)",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 162
+    },
+    {
+      "brand": "Lenovo",
+      "model": "ThinkPad T16 Gen 3 (16-inch WUXGA)",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 142
+    },
+    {
+      "brand": "Lenovo",
+      "model": "ThinkPad P1 Gen 7 (16-inch 4K OLED)",
+      "screenResolution": "3840x2400",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 2.5,
+      "ppi": 283
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Yoga Slim 7x (14.5-inch 3K OLED)",
+      "screenResolution": "2944x1840",
+      "cssViewportWidth": 1472,
+      "cssViewportHeight": 920,
+      "dpr": 2.0,
+      "ppi": 240
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Yoga 9i 2-in-1 (14-inch 2.8K OLED)",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 243
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Yoga 7i 2-in-1 (16-inch 2K)",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 142
+    },
+    {
+      "brand": "Lenovo",
+      "model": "IdeaPad Slim 5 (16-inch 2K)",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 142
+    },
+    {
+      "brand": "Lenovo",
+      "model": "IdeaPad Slim 3 (15.6-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Legion Pro 7i Gen 9 (16-inch WQXGA)",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 189
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Legion Slim 5 Gen 9 (16-inch WQXGA)",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 189
+    },
+    {
+      "brand": "Lenovo",
+      "model": "LOQ 15IRX9 (15.6-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "HP",
+      "model": "Spectre x360 14 (2024) 2.8K OLED",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 243
+    },
+    {
+      "brand": "HP",
+      "model": "Spectre x360 16 (2024) 2.8K OLED",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 212
+    },
+    {
+      "brand": "HP",
+      "model": "OmniBook X 14 (Snapdragon 2.2K)",
+      "screenResolution": "2240x1400",
+      "cssViewportWidth": 1493,
+      "cssViewportHeight": 933,
+      "dpr": 1.5,
+      "ppi": 189
+    },
+    {
+      "brand": "HP",
+      "model": "OmniBook Ultra Flip 14 (2.8K OLED)",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 243
+    },
+    {
+      "brand": "HP",
+      "model": "Envy x360 14 (2024) FHD+",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 162
+    },
+    {
+      "brand": "HP",
+      "model": "Envy x360 16 (2024) WQXGA",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 189
+    },
+    {
+      "brand": "HP",
+      "model": "Pavilion Plus 14 (2.8K OLED)",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 243
+    },
+    {
+      "brand": "HP",
+      "model": "Pavilion 15 (15.6-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "HP",
+      "model": "EliteBook 840 G11 (14-inch WUXGA)",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 162
+    },
+    {
+      "brand": "HP",
+      "model": "ProBook 450 G10 (15.6-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "HP",
+      "model": "Omen Transcend 14 (2.8K OLED)",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 243
+    },
+    {
+      "brand": "HP",
+      "model": "Omen 16 (16.1-inch QHD)",
+      "screenResolution": "2560x1440",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 960,
+      "dpr": 1.5,
+      "ppi": 182
+    },
+    {
+      "brand": "HP",
+      "model": "Victus 15 (15.6-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "ASUS",
+      "model": "Zenbook S 14 (UX5406) 3K OLED",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 243
+    },
+    {
+      "brand": "ASUS",
+      "model": "Zenbook S 16 (UM5606) 3K OLED",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 212
+    },
+    {
+      "brand": "ASUS",
+      "model": "Zenbook 14 OLED (UX3405) FHD+",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 162
+    },
+    {
+      "brand": "ASUS",
+      "model": "Zenbook DUO (2024) Dual 3K OLED",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 243
+    },
+    {
+      "brand": "ASUS",
+      "model": "Vivobook S 15 OLED (S5507) 3K",
+      "screenResolution": "2880x1620",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 810,
+      "dpr": 2.0,
+      "ppi": 212
+    },
+    {
+      "brand": "ASUS",
+      "model": "Vivobook 16 (X1605) WUXGA",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 142
+    },
+    {
+      "brand": "ASUS",
+      "model": "Vivobook 15 (X1504) FHD",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "ASUS",
+      "model": "ROG Zephyrus G16 (2024) 2.5K OLED",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 189
+    },
+    {
+      "brand": "ASUS",
+      "model": "ROG Zephyrus G14 (2024) 3K OLED",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 243
+    },
+    {
+      "brand": "ASUS",
+      "model": "ROG Strix SCAR 18 (2024) 2.5K",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 168
+    },
+    {
+      "brand": "ASUS",
+      "model": "ROG Strix G16 (2024) FHD+",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 142
+    },
+    {
+      "brand": "ASUS",
+      "model": "TUF Gaming A15 (2024) FHD",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "Microsoft",
+      "model": "Surface Laptop 7 (15-inch)",
+      "screenResolution": "2496x1664",
+      "cssViewportWidth": 1664,
+      "cssViewportHeight": 1109,
+      "dpr": 1.5,
+      "ppi": 201
+    },
+    {
+      "brand": "Microsoft",
+      "model": "Surface Laptop 7 (13.8-inch)",
+      "screenResolution": "2304x1536",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 1024,
+      "dpr": 1.5,
+      "ppi": 201
+    },
+    {
+      "brand": "Microsoft",
+      "model": "Surface Laptop 6 (15-inch)",
+      "screenResolution": "2496x1664",
+      "cssViewportWidth": 1664,
+      "cssViewportHeight": 1109,
+      "dpr": 1.5,
+      "ppi": 201
+    },
+    {
+      "brand": "Microsoft",
+      "model": "Surface Laptop 6 (13.5-inch)",
+      "screenResolution": "2256x1504",
+      "cssViewportWidth": 1504,
+      "cssViewportHeight": 1003,
+      "dpr": 1.5,
+      "ppi": 201
+    },
+    {
+      "brand": "Microsoft",
+      "model": "Surface Laptop Studio 2 (14.4-inch)",
+      "screenResolution": "2400x1600",
+      "cssViewportWidth": 1600,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 200
+    },
+    {
+      "brand": "Microsoft",
+      "model": "Surface Laptop Go 3 (12.4-inch)",
+      "screenResolution": "1536x1024",
+      "cssViewportWidth": 1229,
+      "cssViewportHeight": 819,
+      "dpr": 1.25,
+      "ppi": 148
+    },
+    {
+      "brand": "Acer",
+      "model": "Swift Go 14 OLED (2.8K)",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 243
+    },
+    {
+      "brand": "Acer",
+      "model": "Swift 14 AI (14.5-inch WQXGA)",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 208
+    },
+    {
+      "brand": "Acer",
+      "model": "Aspire 5 (15.6-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "Acer",
+      "model": "Predator Helios Neo 16 (WQXGA)",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 189
+    },
+    {
+      "brand": "Acer",
+      "model": "Nitro V 15 (15.6-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "MSI",
+      "model": "Stealth 16 AI Studio (UHD+)",
+      "screenResolution": "3840x2400",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 2.5,
+      "ppi": 283
+    },
+    {
+      "brand": "MSI",
+      "model": "Prestige 16 AI Evo (QHD+)",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 189
+    },
+    {
+      "brand": "MSI",
+      "model": "Katana 15 (15.6-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "MSI",
+      "model": "Cyborg 15 (15.6-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "Razer",
+      "model": "Razer Blade 16 (UHD+ Dual Mode)",
+      "screenResolution": "3840x2400",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 2.5,
+      "ppi": 283
+    },
+    {
+      "brand": "Razer",
+      "model": "Razer Blade 14 (QHD+)",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 216
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Book4 Ultra (16-inch 3K)",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 212
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Book4 Pro 360 (16-inch 3K)",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 212
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Book4 Pro (14-inch 3K)",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 243
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Book4 Edge (16-inch 3K)",
+      "screenResolution": "2880x1800",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 900,
+      "dpr": 2.0,
+      "ppi": 212
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Book4 (15.6-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "LG",
+      "model": "LG gram Pro 17 (WQXGA)",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 178
+    },
+    {
+      "brand": "LG",
+      "model": "LG gram 16 (WQXGA)",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 189
+    },
+    {
+      "brand": "LG",
+      "model": "LG gram 14 (WUXGA)",
+      "screenResolution": "1920x1200",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 960,
+      "dpr": 1.25,
+      "ppi": 162
+    },
+    {
+      "brand": "Huawei",
+      "model": "MateBook X Pro (2024) 3.1K OLED",
+      "screenResolution": "3120x2080",
+      "cssViewportWidth": 1560,
+      "cssViewportHeight": 1040,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Huawei",
+      "model": "MateBook 14 (2024) 2.8K OLED",
+      "screenResolution": "2880x1920",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 960,
+      "dpr": 2.0,
+      "ppi": 243
+    },
+    {
+      "brand": "Framework",
+      "model": "Framework Laptop 13 (2.8K)",
+      "screenResolution": "2880x1920",
+      "cssViewportWidth": 1440,
+      "cssViewportHeight": 960,
+      "dpr": 2.0,
+      "ppi": 257
+    },
+    {
+      "brand": "Framework",
+      "model": "Framework Laptop 16 (WQXGA)",
+      "screenResolution": "2560x1600",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 1067,
+      "dpr": 1.5,
+      "ppi": 189
+    },
+    {
+      "brand": "Google",
+      "model": "Pixelbook Go (13.3-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 166
+    },
+    {
+      "brand": "Acer",
+      "model": "Chromebook Plus 515 (15.6-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "Lenovo",
+      "model": "IdeaPad Duet 5 Chromebook (13.3-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 166
+    },
+    {
+      "brand": "HP",
+      "model": "Chromebook Plus x360 14",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 157
+    },
+    {
+      "brand": "ASUS",
+      "model": "Chromebook Plus CX34",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 157
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Chromebook Plus (15.6-inch FHD)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "Standard Desktop/Laptop",
+      "model": "1366x768 HD Budget Laptop",
+      "screenResolution": "1366x768",
+      "cssViewportWidth": 1366,
+      "cssViewportHeight": 768,
+      "dpr": 1.0,
+      "ppi": 100
+    },
+    {
+      "brand": "Standard Desktop/Laptop",
+      "model": "1920x1080 FHD Laptop (100% Scale)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1920,
+      "cssViewportHeight": 1080,
+      "dpr": 1.0,
+      "ppi": 141
+    },
+    {
+      "brand": "Standard Desktop/Laptop",
+      "model": "1920x1080 FHD Laptop (125% Scale)",
+      "screenResolution": "1920x1080",
+      "cssViewportWidth": 1536,
+      "cssViewportHeight": 864,
+      "dpr": 1.25,
+      "ppi": 141
+    },
+    {
+      "brand": "Standard Desktop/Laptop",
+      "model": "2560x1440 QHD Laptop (150% Scale)",
+      "screenResolution": "2560x1440",
+      "cssViewportWidth": 1707,
+      "cssViewportHeight": 960,
+      "dpr": 1.5,
+      "ppi": 189
+    },
+    {
+      "brand": "Standard Desktop/Laptop",
+      "model": "3840x2160 4K UHD Laptop (200% Scale)",
+      "screenResolution": "3840x2160",
+      "cssViewportWidth": 1920,
+      "cssViewportHeight": 1080,
+      "dpr": 2.0,
+      "ppi": 282
+    }
+  ]
+}
