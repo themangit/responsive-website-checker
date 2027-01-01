@@ -2,6 +2,7 @@
 
 import laptops from "../data/laptops.json" with { type: "json" };
 import smartphone from "../data/smartphones.json" with { type: "json" };
+import tablets from "../data/tablets.json" with { type: "json" };
 
 const deviceCatalogs = {
   laptop: {
@@ -14,7 +15,7 @@ const deviceCatalogs = {
   },
   tablet: {
     label: "Tablet",
-    data: { devices: [] }
+    data: tablets
   }
 };
 

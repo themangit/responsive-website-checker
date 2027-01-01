@@ -1,0 +1,816 @@
+{
+  "category": "Tablet",
+  "total": 90,
+  "devices": [
+    {
+      "brand": "Apple",
+      "model": "iPad Pro 13-inch (M4)",
+      "screenResolution": "2064x2752",
+      "cssViewportWidth": 1032,
+      "cssViewportHeight": 1376,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad Pro 11-inch (M4)",
+      "screenResolution": "1668x2420",
+      "cssViewportWidth": 834,
+      "cssViewportHeight": 1210,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad Air 13-inch (M2 / M3)",
+      "screenResolution": "2048x2732",
+      "cssViewportWidth": 1024,
+      "cssViewportHeight": 1366,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad Air 11-inch (M2 / M3)",
+      "screenResolution": "1640x2360",
+      "cssViewportWidth": 820,
+      "cssViewportHeight": 1180,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad mini (7th Gen / A17 Pro)",
+      "screenResolution": "1488x2266",
+      "cssViewportWidth": 744,
+      "cssViewportHeight": 1133,
+      "dpr": 2.0,
+      "ppi": 326
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad (11th Gen)",
+      "screenResolution": "1640x2360",
+      "cssViewportWidth": 820,
+      "cssViewportHeight": 1180,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad (10th Gen)",
+      "screenResolution": "1640x2360",
+      "cssViewportWidth": 820,
+      "cssViewportHeight": 1180,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad Pro 12.9-inch (6th Gen)",
+      "screenResolution": "2048x2732",
+      "cssViewportWidth": 1024,
+      "cssViewportHeight": 1366,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad Pro 11-inch (4th Gen)",
+      "screenResolution": "1668x2388",
+      "cssViewportWidth": 834,
+      "cssViewportHeight": 1194,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad Air (5th Gen)",
+      "screenResolution": "1640x2360",
+      "cssViewportWidth": 820,
+      "cssViewportHeight": 1180,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad mini (6th Gen)",
+      "screenResolution": "1488x2266",
+      "cssViewportWidth": 744,
+      "cssViewportHeight": 1133,
+      "dpr": 2.0,
+      "ppi": 326
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad (9th Gen)",
+      "screenResolution": "1620x2160",
+      "cssViewportWidth": 810,
+      "cssViewportHeight": 1080,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad (8th Gen)",
+      "screenResolution": "1620x2160",
+      "cssViewportWidth": 810,
+      "cssViewportHeight": 1080,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad Air (4th Gen)",
+      "screenResolution": "1640x2360",
+      "cssViewportWidth": 820,
+      "cssViewportHeight": 1180,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad (7th Gen)",
+      "screenResolution": "1620x2160",
+      "cssViewportWidth": 810,
+      "cssViewportHeight": 1080,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad mini (5th Gen)",
+      "screenResolution": "1536x2048",
+      "cssViewportWidth": 768,
+      "cssViewportHeight": 1024,
+      "dpr": 2.0,
+      "ppi": 326
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad Air (3rd Gen)",
+      "screenResolution": "1668x2224",
+      "cssViewportWidth": 834,
+      "cssViewportHeight": 1112,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad Pro 12.9-inch (5th Gen)",
+      "screenResolution": "2048x2732",
+      "cssViewportWidth": 1024,
+      "cssViewportHeight": 1366,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad Pro 11-inch (3rd Gen)",
+      "screenResolution": "1668x2388",
+      "cssViewportWidth": 834,
+      "cssViewportHeight": 1194,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Apple",
+      "model": "iPad (6th Gen)",
+      "screenResolution": "1536x2048",
+      "cssViewportWidth": 768,
+      "cssViewportHeight": 1024,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab S10 Ultra",
+      "screenResolution": "1848x2960",
+      "cssViewportWidth": 924,
+      "cssViewportHeight": 1480,
+      "dpr": 2.0,
+      "ppi": 239
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab S10+",
+      "screenResolution": "1752x2800",
+      "cssViewportWidth": 876,
+      "cssViewportHeight": 1400,
+      "dpr": 2.0,
+      "ppi": 266
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab S9 Ultra",
+      "screenResolution": "1848x2960",
+      "cssViewportWidth": 924,
+      "cssViewportHeight": 1480,
+      "dpr": 2.0,
+      "ppi": 239
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab S9+",
+      "screenResolution": "1752x2800",
+      "cssViewportWidth": 876,
+      "cssViewportHeight": 1400,
+      "dpr": 2.0,
+      "ppi": 266
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab S9",
+      "screenResolution": "1600x2560",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 2.0,
+      "ppi": 274
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab S9 FE+",
+      "screenResolution": "1600x2560",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 2.0,
+      "ppi": 243
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab S9 FE",
+      "screenResolution": "1440x2304",
+      "cssViewportWidth": 720,
+      "cssViewportHeight": 1152,
+      "dpr": 2.0,
+      "ppi": 249
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab S8 Ultra",
+      "screenResolution": "1848x2960",
+      "cssViewportWidth": 924,
+      "cssViewportHeight": 1480,
+      "dpr": 2.0,
+      "ppi": 239
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab S8+",
+      "screenResolution": "1752x2800",
+      "cssViewportWidth": 876,
+      "cssViewportHeight": 1400,
+      "dpr": 2.0,
+      "ppi": 266
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab S8",
+      "screenResolution": "1600x2560",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 2.0,
+      "ppi": 274
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab S7+",
+      "screenResolution": "1752x2800",
+      "cssViewportWidth": 876,
+      "cssViewportHeight": 1400,
+      "dpr": 2.0,
+      "ppi": 266
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab S7",
+      "screenResolution": "1600x2560",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 2.0,
+      "ppi": 274
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab S7 FE",
+      "screenResolution": "1600x2560",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 2.0,
+      "ppi": 243
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab S6 Lite (2024)",
+      "screenResolution": "1200x2000",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1333,
+      "dpr": 1.5,
+      "ppi": 224
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab A9+",
+      "screenResolution": "1200x1920",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 1.5,
+      "ppi": 206
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab A9",
+      "screenResolution": "800x1340",
+      "cssViewportWidth": 602,
+      "cssViewportHeight": 1008,
+      "dpr": 1.33,
+      "ppi": 179
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab A8",
+      "screenResolution": "1200x1920",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 1.5,
+      "ppi": 216
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab A7",
+      "screenResolution": "1200x2000",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1333,
+      "dpr": 1.5,
+      "ppi": 224
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab A7 Lite",
+      "screenResolution": "800x1340",
+      "cssViewportWidth": 602,
+      "cssViewportHeight": 1008,
+      "dpr": 1.33,
+      "ppi": 179
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Tab Active 5",
+      "screenResolution": "1200x1920",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 1.5,
+      "ppi": 283
+    },
+    {
+      "brand": "Microsoft",
+      "model": "Surface Pro 11 (13-inch OLED)",
+      "screenResolution": "1920x2880",
+      "cssViewportWidth": 960,
+      "cssViewportHeight": 1440,
+      "dpr": 2.0,
+      "ppi": 267
+    },
+    {
+      "brand": "Microsoft",
+      "model": "Surface Pro 10 (13-inch)",
+      "screenResolution": "1920x2880",
+      "cssViewportWidth": 960,
+      "cssViewportHeight": 1440,
+      "dpr": 2.0,
+      "ppi": 267
+    },
+    {
+      "brand": "Microsoft",
+      "model": "Surface Pro 9 (13-inch)",
+      "screenResolution": "1920x2880",
+      "cssViewportWidth": 960,
+      "cssViewportHeight": 1440,
+      "dpr": 2.0,
+      "ppi": 267
+    },
+    {
+      "brand": "Microsoft",
+      "model": "Surface Pro 8 (13-inch)",
+      "screenResolution": "1920x2880",
+      "cssViewportWidth": 960,
+      "cssViewportHeight": 1440,
+      "dpr": 2.0,
+      "ppi": 267
+    },
+    {
+      "brand": "Microsoft",
+      "model": "Surface Go 4 (10.5-inch)",
+      "screenResolution": "1280x1920",
+      "cssViewportWidth": 853,
+      "cssViewportHeight": 1280,
+      "dpr": 1.5,
+      "ppi": 220
+    },
+    {
+      "brand": "Microsoft",
+      "model": "Surface Go 3 (10.5-inch)",
+      "screenResolution": "1280x1920",
+      "cssViewportWidth": 853,
+      "cssViewportHeight": 1280,
+      "dpr": 1.5,
+      "ppi": 220
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi Pad 7 Pro",
+      "screenResolution": "2136x3200",
+      "cssViewportWidth": 854,
+      "cssViewportHeight": 1280,
+      "dpr": 2.5,
+      "ppi": 345
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi Pad 7",
+      "screenResolution": "2136x3200",
+      "cssViewportWidth": 854,
+      "cssViewportHeight": 1280,
+      "dpr": 2.5,
+      "ppi": 345
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi Pad 6S Pro 12.4",
+      "screenResolution": "2032x3048",
+      "cssViewportWidth": 813,
+      "cssViewportHeight": 1219,
+      "dpr": 2.5,
+      "ppi": 294
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi Pad 6",
+      "screenResolution": "1800x2880",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 2.25,
+      "ppi": 309
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi Pad 5",
+      "screenResolution": "1600x2560",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 2.0,
+      "ppi": 274
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Pad Pro",
+      "screenResolution": "1600x2560",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 2.0,
+      "ppi": 249
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Pad SE",
+      "screenResolution": "1200x1920",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 1.5,
+      "ppi": 207
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Pad SE 8.7",
+      "screenResolution": "800x1340",
+      "cssViewportWidth": 602,
+      "cssViewportHeight": 1008,
+      "dpr": 1.33,
+      "ppi": 179
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO Pad",
+      "screenResolution": "1600x2560",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 2.0,
+      "ppi": 249
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Pad 2",
+      "screenResolution": "2120x3000",
+      "cssViewportWidth": 848,
+      "cssViewportHeight": 1200,
+      "dpr": 2.5,
+      "ppi": 303
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Pad",
+      "screenResolution": "2000x2800",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1120,
+      "dpr": 2.5,
+      "ppi": 296
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Pad Go",
+      "screenResolution": "1720x2408",
+      "cssViewportWidth": 860,
+      "cssViewportHeight": 1204,
+      "dpr": 2.0,
+      "ppi": 260
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Pad 3 Pro",
+      "screenResolution": "2120x3000",
+      "cssViewportWidth": 848,
+      "cssViewportHeight": 1200,
+      "dpr": 2.5,
+      "ppi": 303
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Pad Air",
+      "screenResolution": "1200x2000",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1333,
+      "dpr": 1.5,
+      "ppi": 225
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo Pad 3 Pro",
+      "screenResolution": "2064x3096",
+      "cssViewportWidth": 826,
+      "cssViewportHeight": 1238,
+      "dpr": 2.5,
+      "ppi": 286
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme Pad 2",
+      "screenResolution": "1200x2000",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1333,
+      "dpr": 1.5,
+      "ppi": 203
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme Pad X",
+      "screenResolution": "1200x2000",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1333,
+      "dpr": 1.5,
+      "ppi": 213
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel Tablet",
+      "screenResolution": "1600x2560",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 2.0,
+      "ppi": 276
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Lenovo Tab P12",
+      "screenResolution": "1840x2944",
+      "cssViewportWidth": 920,
+      "cssViewportHeight": 1472,
+      "dpr": 2.0,
+      "ppi": 273
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Lenovo Tab Plus",
+      "screenResolution": "1200x2000",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1333,
+      "dpr": 1.5,
+      "ppi": 203
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Lenovo Tab M11",
+      "screenResolution": "1200x1920",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 1.5,
+      "ppi": 207
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Lenovo Tab P11 Pro (2nd Gen)",
+      "screenResolution": "1536x2560",
+      "cssViewportWidth": 768,
+      "cssViewportHeight": 1280,
+      "dpr": 2.0,
+      "ppi": 267
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Lenovo Tab P11 (2nd Gen)",
+      "screenResolution": "1200x2000",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1333,
+      "dpr": 1.5,
+      "ppi": 203
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Lenovo Tab M10 Plus (3rd Gen)",
+      "screenResolution": "1200x2000",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1333,
+      "dpr": 1.5,
+      "ppi": 220
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Lenovo Tab M9",
+      "screenResolution": "800x1340",
+      "cssViewportWidth": 602,
+      "cssViewportHeight": 1008,
+      "dpr": 1.33,
+      "ppi": 173
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Lenovo Legion Tab (Y700)",
+      "screenResolution": "1600x2560",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 2.0,
+      "ppi": 343
+    },
+    {
+      "brand": "Amazon Fire",
+      "model": "Fire Max 11",
+      "screenResolution": "1200x2000",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1333,
+      "dpr": 1.5,
+      "ppi": 213
+    },
+    {
+      "brand": "Amazon Fire",
+      "model": "Fire HD 10 (2023)",
+      "screenResolution": "1200x1920",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 1.5,
+      "ppi": 224
+    },
+    {
+      "brand": "Amazon Fire",
+      "model": "Fire HD 8 (2022)",
+      "screenResolution": "800x1280",
+      "cssViewportWidth": 602,
+      "cssViewportHeight": 962,
+      "dpr": 1.33,
+      "ppi": 189
+    },
+    {
+      "brand": "Amazon Fire",
+      "model": "Fire HD 8 Plus (2022)",
+      "screenResolution": "800x1280",
+      "cssViewportWidth": 602,
+      "cssViewportHeight": 962,
+      "dpr": 1.33,
+      "ppi": 189
+    },
+    {
+      "brand": "Amazon Fire",
+      "model": "Fire 7 (2022)",
+      "screenResolution": "600x1024",
+      "cssViewportWidth": 600,
+      "cssViewportHeight": 1024,
+      "dpr": 1.0,
+      "ppi": 171
+    },
+    {
+      "brand": "Huawei",
+      "model": "Huawei MatePad Pro 13.2",
+      "screenResolution": "1920x2880",
+      "cssViewportWidth": 960,
+      "cssViewportHeight": 1440,
+      "dpr": 2.0,
+      "ppi": 262
+    },
+    {
+      "brand": "Huawei",
+      "model": "Huawei MatePad Pro 12.2",
+      "screenResolution": "1840x2800",
+      "cssViewportWidth": 920,
+      "cssViewportHeight": 1400,
+      "dpr": 2.0,
+      "ppi": 274
+    },
+    {
+      "brand": "Huawei",
+      "model": "Huawei MatePad 11.5 S",
+      "screenResolution": "1840x2800",
+      "cssViewportWidth": 920,
+      "cssViewportHeight": 1400,
+      "dpr": 2.0,
+      "ppi": 291
+    },
+    {
+      "brand": "Huawei",
+      "model": "Huawei MatePad SE 11",
+      "screenResolution": "1200x1920",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 1.5,
+      "ppi": 207
+    },
+    {
+      "brand": "Honor",
+      "model": "Honor MagicPad 2 (12.3-inch)",
+      "screenResolution": "1920x3000",
+      "cssViewportWidth": 768,
+      "cssViewportHeight": 1200,
+      "dpr": 2.5,
+      "ppi": 290
+    },
+    {
+      "brand": "Honor",
+      "model": "Honor Pad 9",
+      "screenResolution": "1600x2560",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 2.0,
+      "ppi": 249
+    },
+    {
+      "brand": "Honor",
+      "model": "Honor Pad X9",
+      "screenResolution": "1200x2000",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1333,
+      "dpr": 1.5,
+      "ppi": 203
+    },
+    {
+      "brand": "Nokia",
+      "model": "Nokia T21",
+      "screenResolution": "1200x2000",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1333,
+      "dpr": 1.5,
+      "ppi": 224
+    },
+    {
+      "brand": "Nokia",
+      "model": "Nokia T20",
+      "screenResolution": "1200x2000",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1333,
+      "dpr": 1.5,
+      "ppi": 224
+    },
+    {
+      "brand": "TCL",
+      "model": "TCL NXTPAPER 14",
+      "screenResolution": "1600x2400",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1200,
+      "dpr": 2.0,
+      "ppi": 202
+    },
+    {
+      "brand": "TCL",
+      "model": "TCL Tab 10 Gen 2",
+      "screenResolution": "1200x2000",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1333,
+      "dpr": 1.5,
+      "ppi": 225
+    },
+    {
+      "brand": "ASUS",
+      "model": "ROG Flow Z13 (13.4-inch)",
+      "screenResolution": "1600x2560",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1280,
+      "dpr": 2.0,
+      "ppi": 225
+    },
+    {
+      "brand": "Motorola",
+      "model": "Moto Tab G70",
+      "screenResolution": "1200x2000",
+      "cssViewportWidth": 800,
+      "cssViewportHeight": 1333,
+      "dpr": 1.5,
+      "ppi": 212
+    }
+  ]
+}

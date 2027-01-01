@@ -1,7 +1,11 @@
+
 // api/brands.js
 
 import laptops from "../data/laptops.json" with { type: "json" };
-import smartphone from "../data/smartphones.json" with { type: "json" };
+import smartphones from "../data/smartphones.json" with { type: "json" };
+import tablets from "../data/tablets.json" with { type: "json" };
+
+
 const deviceCatalogs = {
   laptop: {
     label: "Laptop",
@@ -9,11 +13,11 @@ const deviceCatalogs = {
   },
   smartphone: {
     label: "Smartphone",
-    data: smartphone
+    data: smartphones
   },
   tablet: {
     label: "Tablet",
-    data: { devices: [] }
+    data: tablets
   }
 };
 
@@ -35,7 +39,6 @@ export default function handler(req, res) {
   }
 
   const category = (req.query.category || "laptop").toLowerCase();
-
   const catalog = deviceCatalogs[category];
 
   if (!catalog) {
@@ -47,9 +50,7 @@ export default function handler(req, res) {
   }
 
   const brands = [
-    ...new Set(
-      catalog.data.devices.map(device => device.brand)
-    )
+    ...new Set(catalog.data.devices.map(device => device.brand))
   ].sort();
 
   return res.status(200).json({
