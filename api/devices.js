@@ -1,5 +1,21 @@
+// api/devices.js
 
 import laptops from "../data/laptops.json" with { type: "json" };
+
+const deviceCatalogs = {
+  laptop: {
+    label: "Laptop",
+    data: laptops
+  },
+  smartphone: {
+    label: "Smartphone",
+    data: { devices: [] }
+  },
+  tablet: {
+    label: "Tablet",
+    data: { devices: [] }
+  }
+};
 
 export default function handler(req, res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
@@ -18,19 +34,31 @@ export default function handler(req, res) {
     });
   }
 
+  const category = (req.query.category || "laptop").toLowerCase();
   const brand = req.query.brand;
 
-  let devices = laptops.devices;
+  const catalog = deviceCatalogs[category];
+
+  if (!catalog) {
+    return res.status(400).json({
+      success: false,
+      message: "Invalid category",
+      supportedCategories: Object.keys(deviceCatalogs)
+    });
+  }
+
+  let devices = catalog.data.devices;
 
   if (brand) {
     devices = devices.filter(
-      device => device.brand.toLowerCase() === brand.toLowerCase()
+      device =>
+        device.brand.toLowerCase() === brand.toLowerCase()
     );
   }
 
   return res.status(200).json({
     success: true,
-    category: "Laptop",
+    category: catalog.label,
     total: devices.length,
     devices
   });

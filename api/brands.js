@@ -1,9 +1,26 @@
+// api/brands.js
 
 import laptops from "../data/laptops.json" with { type: "json" };
+
+const deviceCatalogs = {
+  laptop: {
+    label: "Laptop",
+    data: laptops
+  },
+  smartphone: {
+    label: "Smartphone",
+    data: { devices: [] }
+  },
+  tablet: {
+    label: "Tablet",
+    data: { devices: [] }
+  }
+};
 
 export default function handler(req, res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "GET, OPTIONS");
+  res.setHeader("Access-Control-Allow-Headers", "Content-Type");
   res.setHeader("Cache-Control", "public, max-age=3600");
 
   if (req.method === "OPTIONS") {
@@ -17,12 +34,27 @@ export default function handler(req, res) {
     });
   }
 
+  const category = (req.query.category || "laptop").toLowerCase();
+
+  const catalog = deviceCatalogs[category];
+
+  if (!catalog) {
+    return res.status(400).json({
+      success: false,
+      message: "Invalid category",
+      supportedCategories: Object.keys(deviceCatalogs)
+    });
+  }
+
   const brands = [
-    ...new Set(laptops.devices.map(device => device.brand))
+    ...new Set(
+      catalog.data.devices.map(device => device.brand)
+    )
   ].sort();
 
   return res.status(200).json({
     success: true,
+    category: catalog.label,
     total: brands.length,
     brands
   });
