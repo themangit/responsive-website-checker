@@ -1,7 +1,7 @@
 // api/brands.js
 
 import laptops from "../data/laptops.json" with { type: "json" };
-
+import smartphone from "../data/smartphones.json" with { type: "json" };
 const deviceCatalogs = {
   laptop: {
     label: "Laptop",
@@ -9,7 +9,7 @@ const deviceCatalogs = {
   },
   smartphone: {
     label: "Smartphone",
-    data: { devices: [] }
+    data: smartphone
   },
   tablet: {
     label: "Tablet",
