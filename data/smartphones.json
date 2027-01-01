@@ -1,0 +1,3894 @@
+{
+  "category": "Smartphone",
+  "total": 432,
+  "devices": [
+    {
+      "brand": "Apple",
+      "model": "iPhone 17 Pro Max",
+      "screenResolution": "1320x2868",
+      "cssViewportWidth": 440,
+      "cssViewportHeight": 956,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 17 Pro",
+      "screenResolution": "1206x2622",
+      "cssViewportWidth": 402,
+      "cssViewportHeight": 874,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 17 Air",
+      "screenResolution": "1260x2736",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 912,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 17",
+      "screenResolution": "1179x2556",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 852,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 16e",
+      "screenResolution": "1170x2532",
+      "cssViewportWidth": 390,
+      "cssViewportHeight": 844,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 16 Pro Max",
+      "screenResolution": "1320x2868",
+      "cssViewportWidth": 440,
+      "cssViewportHeight": 956,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 16 Pro",
+      "screenResolution": "1206x2622",
+      "cssViewportWidth": 402,
+      "cssViewportHeight": 874,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 16 Plus",
+      "screenResolution": "1290x2796",
+      "cssViewportWidth": 430,
+      "cssViewportHeight": 932,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 16",
+      "screenResolution": "1179x2556",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 852,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 15 Pro Max",
+      "screenResolution": "1290x2796",
+      "cssViewportWidth": 430,
+      "cssViewportHeight": 932,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 15 Pro",
+      "screenResolution": "1179x2556",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 852,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 15 Plus",
+      "screenResolution": "1290x2796",
+      "cssViewportWidth": 430,
+      "cssViewportHeight": 932,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 15",
+      "screenResolution": "1179x2556",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 852,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 14 Pro Max",
+      "screenResolution": "1290x2796",
+      "cssViewportWidth": 430,
+      "cssViewportHeight": 932,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 14 Pro",
+      "screenResolution": "1179x2556",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 852,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 14 Plus",
+      "screenResolution": "1284x2778",
+      "cssViewportWidth": 428,
+      "cssViewportHeight": 926,
+      "dpr": 3.0,
+      "ppi": 458
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 14",
+      "screenResolution": "1170x2532",
+      "cssViewportWidth": 390,
+      "cssViewportHeight": 844,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone SE (3rd Gen)",
+      "screenResolution": "750x1334",
+      "cssViewportWidth": 375,
+      "cssViewportHeight": 667,
+      "dpr": 2.0,
+      "ppi": 326
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 13 Pro Max",
+      "screenResolution": "1284x2778",
+      "cssViewportWidth": 428,
+      "cssViewportHeight": 926,
+      "dpr": 3.0,
+      "ppi": 458
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 13 Pro",
+      "screenResolution": "1170x2532",
+      "cssViewportWidth": 390,
+      "cssViewportHeight": 844,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 13",
+      "screenResolution": "1170x2532",
+      "cssViewportWidth": 390,
+      "cssViewportHeight": 844,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 13 mini",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 780,
+      "dpr": 3.0,
+      "ppi": 476
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 12 Pro Max",
+      "screenResolution": "1284x2778",
+      "cssViewportWidth": 428,
+      "cssViewportHeight": 926,
+      "dpr": 3.0,
+      "ppi": 458
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 12 Pro",
+      "screenResolution": "1170x2532",
+      "cssViewportWidth": 390,
+      "cssViewportHeight": 844,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 12",
+      "screenResolution": "1170x2532",
+      "cssViewportWidth": 390,
+      "cssViewportHeight": 844,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 12 mini",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 780,
+      "dpr": 3.0,
+      "ppi": 476
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone SE (2nd Gen)",
+      "screenResolution": "750x1334",
+      "cssViewportWidth": 375,
+      "cssViewportHeight": 667,
+      "dpr": 2.0,
+      "ppi": 326
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 11 Pro Max",
+      "screenResolution": "1242x2688",
+      "cssViewportWidth": 414,
+      "cssViewportHeight": 896,
+      "dpr": 3.0,
+      "ppi": 458
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 11 Pro",
+      "screenResolution": "1125x2436",
+      "cssViewportWidth": 375,
+      "cssViewportHeight": 812,
+      "dpr": 3.0,
+      "ppi": 458
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 11",
+      "screenResolution": "828x1792",
+      "cssViewportWidth": 414,
+      "cssViewportHeight": 896,
+      "dpr": 2.0,
+      "ppi": 326
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone XS Max",
+      "screenResolution": "1242x2688",
+      "cssViewportWidth": 414,
+      "cssViewportHeight": 896,
+      "dpr": 3.0,
+      "ppi": 458
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone XS",
+      "screenResolution": "1125x2436",
+      "cssViewportWidth": 375,
+      "cssViewportHeight": 812,
+      "dpr": 3.0,
+      "ppi": 458
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone XR",
+      "screenResolution": "828x1792",
+      "cssViewportWidth": 414,
+      "cssViewportHeight": 896,
+      "dpr": 2.0,
+      "ppi": 326
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone X",
+      "screenResolution": "1125x2436",
+      "cssViewportWidth": 375,
+      "cssViewportHeight": 812,
+      "dpr": 3.0,
+      "ppi": 458
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 8 Plus",
+      "screenResolution": "1080x1920",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 640,
+      "dpr": 3.0,
+      "ppi": 401
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 8",
+      "screenResolution": "750x1334",
+      "cssViewportWidth": 375,
+      "cssViewportHeight": 667,
+      "dpr": 2.0,
+      "ppi": 326
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S26 Ultra",
+      "screenResolution": "1440x3120",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 3.5,
+      "ppi": 498
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S26+",
+      "screenResolution": "1440x3120",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 3.5,
+      "ppi": 513
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S26",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 780,
+      "dpr": 3.0,
+      "ppi": 416
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S25 Ultra",
+      "screenResolution": "1440x3120",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 3.5,
+      "ppi": 498
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S25+",
+      "screenResolution": "1440x3120",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 3.5,
+      "ppi": 513
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S25",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 780,
+      "dpr": 3.0,
+      "ppi": 416
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S25 Edge",
+      "screenResolution": "1440x3120",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 3.5,
+      "ppi": 513
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S24 Ultra",
+      "screenResolution": "1440x3120",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 3.5,
+      "ppi": 505
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S24+",
+      "screenResolution": "1440x3120",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 3.5,
+      "ppi": 513
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S24",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 780,
+      "dpr": 3.0,
+      "ppi": 416
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S24 FE",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 780,
+      "dpr": 3.0,
+      "ppi": 385
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S23 Ultra",
+      "screenResolution": "1440x3088",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 882,
+      "dpr": 3.5,
+      "ppi": 500
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S23+",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 780,
+      "dpr": 3.0,
+      "ppi": 393
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S23",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 780,
+      "dpr": 3.0,
+      "ppi": 425
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S23 FE",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 780,
+      "dpr": 3.0,
+      "ppi": 403
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S22 Ultra",
+      "screenResolution": "1440x3088",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 882,
+      "dpr": 3.5,
+      "ppi": 500
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S22+",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 780,
+      "dpr": 3.0,
+      "ppi": 393
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S22",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 780,
+      "dpr": 3.0,
+      "ppi": 425
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S21 Ultra",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 515
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S21+",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 3.0,
+      "ppi": 394
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S21",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 3.0,
+      "ppi": 421
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S21 FE",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 3.0,
+      "ppi": 411
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S20 Ultra",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 511
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S20+",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 525
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S20",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 563
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S20 FE",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 3.0,
+      "ppi": 407
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Note 20 Ultra",
+      "screenResolution": "1440x3088",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 882,
+      "dpr": 3.5,
+      "ppi": 496
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Note 20",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 3.0,
+      "ppi": 393
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold 7 (Main)",
+      "screenResolution": "1968x2184",
+      "cssViewportWidth": 656,
+      "cssViewportHeight": 728,
+      "dpr": 3.0,
+      "ppi": 368
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold 6 (Main)",
+      "screenResolution": "1856x2160",
+      "cssViewportWidth": 619,
+      "cssViewportHeight": 720,
+      "dpr": 3.0,
+      "ppi": 374
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold 6 (Cover)",
+      "screenResolution": "968x2376",
+      "cssViewportWidth": 369,
+      "cssViewportHeight": 905,
+      "dpr": 2.625,
+      "ppi": 410
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold 5 (Main)",
+      "screenResolution": "1812x2176",
+      "cssViewportWidth": 604,
+      "cssViewportHeight": 725,
+      "dpr": 3.0,
+      "ppi": 373
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold 5 (Cover)",
+      "screenResolution": "904x2316",
+      "cssViewportWidth": 344,
+      "cssViewportHeight": 882,
+      "dpr": 2.625,
+      "ppi": 402
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip 7",
+      "screenResolution": "1080x2520",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 840,
+      "dpr": 3.0,
+      "ppi": 400
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip 6",
+      "screenResolution": "1080x2640",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 880,
+      "dpr": 3.0,
+      "ppi": 426
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip 5",
+      "screenResolution": "1080x2640",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 880,
+      "dpr": 3.0,
+      "ppi": 426
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A56 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 385
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A55 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 390
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A54 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 403
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A53 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 405
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A52s 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 405
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A36 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 385
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A35 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 390
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A34 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 390
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A26 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 385
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A25 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 396
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A24",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 396
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A16 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 385
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A15 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 396
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A14 5G",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 917,
+      "dpr": 2.625,
+      "ppi": 400
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A06",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 262
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A05s",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 393
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A05",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 262
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy M55 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 393
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy M35 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 390
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy M34 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 396
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy M15 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 396
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy F55 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 393
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy F15 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 396
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 10 Pro XL",
+      "screenResolution": "1344x2992",
+      "cssViewportWidth": 448,
+      "cssViewportHeight": 997,
+      "dpr": 3.0,
+      "ppi": 486
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 10 Pro",
+      "screenResolution": "1280x2856",
+      "cssViewportWidth": 427,
+      "cssViewportHeight": 952,
+      "dpr": 3.0,
+      "ppi": 495
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 10",
+      "screenResolution": "1080x2424",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 923,
+      "dpr": 2.625,
+      "ppi": 422
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 9a",
+      "screenResolution": "1080x2424",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 923,
+      "dpr": 2.625,
+      "ppi": 422
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 9 Pro XL",
+      "screenResolution": "1344x2992",
+      "cssViewportWidth": 448,
+      "cssViewportHeight": 997,
+      "dpr": 3.0,
+      "ppi": 486
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 9 Pro",
+      "screenResolution": "1280x2856",
+      "cssViewportWidth": 427,
+      "cssViewportHeight": 952,
+      "dpr": 3.0,
+      "ppi": 495
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 9",
+      "screenResolution": "1080x2424",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 923,
+      "dpr": 2.625,
+      "ppi": 422
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 9 Pro Fold (Main)",
+      "screenResolution": "2076x2152",
+      "cssViewportWidth": 791,
+      "cssViewportHeight": 820,
+      "dpr": 2.625,
+      "ppi": 373
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 9 Pro Fold (Cover)",
+      "screenResolution": "1080x2424",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 923,
+      "dpr": 2.625,
+      "ppi": 422
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 8a",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 430
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 8 Pro",
+      "screenResolution": "1344x2992",
+      "cssViewportWidth": 448,
+      "cssViewportHeight": 997,
+      "dpr": 3.0,
+      "ppi": 489
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 8",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 428
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 7a",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 429
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 7 Pro",
+      "screenResolution": "1440x3120",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 3.5,
+      "ppi": 512
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 7",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 416
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 6a",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 429
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 6 Pro",
+      "screenResolution": "1440x3120",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 3.5,
+      "ppi": 512
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 6",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 411
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel Fold (Main)",
+      "screenResolution": "1840x2208",
+      "cssViewportWidth": 701,
+      "cssViewportHeight": 841,
+      "dpr": 2.625,
+      "ppi": 378
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 15 Ultra",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 522
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 15 Pro",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 522
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 15",
+      "screenResolution": "1200x2670",
+      "cssViewportWidth": 400,
+      "cssViewportHeight": 890,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14 Ultra",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 522
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14",
+      "screenResolution": "1200x2670",
+      "cssViewportWidth": 400,
+      "cssViewportHeight": 890,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14T Pro",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14T",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14 CIVI",
+      "screenResolution": "1236x2750",
+      "cssViewportWidth": 412,
+      "cssViewportHeight": 917,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13 Pro",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 522
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 3.0,
+      "ppi": 414
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13T Pro",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 14 Pro+ 5G",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 14 Pro 5G",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 14 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 14 4G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 13 Pro+ 5G",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 13 Pro 5G",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 13 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 13 4G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 12 Pro+ 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 12 Pro 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 12 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 12 4G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi 14C",
+      "screenResolution": "720x1640",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 820,
+      "dpr": 2.0,
+      "ppi": 260
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi 13C 5G",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 260
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi 13C",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 260
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi 13 5G",
+      "screenResolution": "1080x2460",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 895,
+      "dpr": 2.75,
+      "ppi": 396
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi 12 5G",
+      "screenResolution": "1080x2460",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 895,
+      "dpr": 2.75,
+      "ppi": 396
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi 12 4G",
+      "screenResolution": "1080x2460",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 895,
+      "dpr": 2.75,
+      "ppi": 396
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi A3",
+      "screenResolution": "720x1650",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 825,
+      "dpr": 2.0,
+      "ppi": 268
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO F7 Pro",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 526
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO F6 Pro",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 526
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO F6",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO F5",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO X7 Pro",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO X7",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO X6 Pro",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO X6",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO X5 Pro",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO M7 Pro 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO M6 Pro 5G",
+      "screenResolution": "1080x2460",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 895,
+      "dpr": 2.75,
+      "ppi": 396
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO M6 5G",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 260
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO C75",
+      "screenResolution": "720x1640",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 820,
+      "dpr": 2.0,
+      "ppi": 260
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO C65",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 260
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 13",
+      "screenResolution": "1440x3168",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 905,
+      "dpr": 3.5,
+      "ppi": 510
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 13R",
+      "screenResolution": "1264x2780",
+      "cssViewportWidth": 421,
+      "cssViewportHeight": 927,
+      "dpr": 3.0,
+      "ppi": 450
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 12",
+      "screenResolution": "1440x3168",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 905,
+      "dpr": 3.5,
+      "ppi": 510
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 12R",
+      "screenResolution": "1264x2780",
+      "cssViewportWidth": 421,
+      "cssViewportHeight": 927,
+      "dpr": 3.0,
+      "ppi": 450
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 11",
+      "screenResolution": "1440x3216",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 919,
+      "dpr": 3.5,
+      "ppi": 525
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 11R",
+      "screenResolution": "1240x2772",
+      "cssViewportWidth": 413,
+      "cssViewportHeight": 924,
+      "dpr": 3.0,
+      "ppi": 451
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 10 Pro",
+      "screenResolution": "1440x3216",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 919,
+      "dpr": 3.5,
+      "ppi": 525
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 10T",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 919,
+      "dpr": 2.625,
+      "ppi": 394
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 9 Pro",
+      "screenResolution": "1440x3216",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 919,
+      "dpr": 3.5,
+      "ppi": 525
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 9",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 402
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Nord 4",
+      "screenResolution": "1240x2772",
+      "cssViewportWidth": 413,
+      "cssViewportHeight": 924,
+      "dpr": 3.0,
+      "ppi": 451
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Nord 3",
+      "screenResolution": "1240x2772",
+      "cssViewportWidth": 413,
+      "cssViewportHeight": 924,
+      "dpr": 3.0,
+      "ppi": 451
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Nord CE 4",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 919,
+      "dpr": 2.625,
+      "ppi": 394
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Nord CE 4 Lite",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 395
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Nord CE 3 Lite",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 391
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Open (Main)",
+      "screenResolution": "2268x2440",
+      "cssViewportWidth": 756,
+      "cssViewportHeight": 813,
+      "dpr": 3.0,
+      "ppi": 426
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo X200 Pro",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 452
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo X200",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo X100 Pro",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo X100",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo V40 Pro",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo V40",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo V40e",
+      "screenResolution": "1080x2392",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 870,
+      "dpr": 2.75,
+      "ppi": 388
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo V30 Pro",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo V30",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo V29 Pro",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo T3 Ultra",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo T3 Pro 5G",
+      "screenResolution": "1080x2392",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 870,
+      "dpr": 2.75,
+      "ppi": 388
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo T3 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo T3x 5G",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 876,
+      "dpr": 2.75,
+      "ppi": 393
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo Y300 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo Y200e 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo Y28 5G",
+      "screenResolution": "720x1612",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 806,
+      "dpr": 2.0,
+      "ppi": 269
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo Y18",
+      "screenResolution": "720x1612",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 806,
+      "dpr": 2.0,
+      "ppi": 269
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO 13",
+      "screenResolution": "1440x3168",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 905,
+      "dpr": 3.5,
+      "ppi": 510
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO 12",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO Neo 10R",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO Neo 9 Pro",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO Z9s Pro",
+      "screenResolution": "1080x2392",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 870,
+      "dpr": 2.75,
+      "ppi": 388
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO Z9 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO Z9x 5G",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 876,
+      "dpr": 2.75,
+      "ppi": 393
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Find X8 Pro",
+      "screenResolution": "1264x2780",
+      "cssViewportWidth": 421,
+      "cssViewportHeight": 927,
+      "dpr": 3.0,
+      "ppi": 450
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Find X8",
+      "screenResolution": "1256x2760",
+      "cssViewportWidth": 419,
+      "cssViewportHeight": 920,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Reno 13 Pro",
+      "screenResolution": "1272x2800",
+      "cssViewportWidth": 424,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 450
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Reno 13",
+      "screenResolution": "1256x2760",
+      "cssViewportWidth": 419,
+      "cssViewportHeight": 920,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Reno 12 Pro",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Reno 12",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Reno 11 Pro",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO F27 Pro+ 5G",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO K12x 5G",
+      "screenResolution": "720x1604",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 802,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO A3 Pro 5G",
+      "screenResolution": "720x1604",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 802,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO A3x 5G",
+      "screenResolution": "720x1604",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 802,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO A79 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 392
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO A59 5G",
+      "screenResolution": "720x1612",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 806,
+      "dpr": 2.0,
+      "ppi": 269
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme GT 7 Pro",
+      "screenResolution": "1264x2780",
+      "cssViewportWidth": 421,
+      "cssViewportHeight": 927,
+      "dpr": 3.0,
+      "ppi": 450
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme GT 6",
+      "screenResolution": "1264x2780",
+      "cssViewportWidth": 421,
+      "cssViewportHeight": 927,
+      "dpr": 3.0,
+      "ppi": 450
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme GT 6T",
+      "screenResolution": "1264x2780",
+      "cssViewportWidth": 421,
+      "cssViewportHeight": 927,
+      "dpr": 3.0,
+      "ppi": 450
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme 14 Pro+ 5G",
+      "screenResolution": "1272x2800",
+      "cssViewportWidth": 424,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 450
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme 14 Pro 5G",
+      "screenResolution": "1080x2392",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 870,
+      "dpr": 2.75,
+      "ppi": 388
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme 13 Pro+ 5G",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme 13 Pro 5G",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme 13+ 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme 12 Pro+ 5G",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme 12+ 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme 12x 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 392
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme Narzo 70 Pro 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme Narzo 70x 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 392
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme P2 Pro 5G",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme P1 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme C67 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 392
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme C65 5G",
+      "screenResolution": "720x1604",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 802,
+      "dpr": 2.0,
+      "ppi": 264
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme C63",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 260
+    },
+    {
+      "brand": "Motorola",
+      "model": "Motorola Edge 50 Ultra",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "Motorola",
+      "model": "Motorola Edge 50 Pro",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "Motorola",
+      "model": "Motorola Edge 50 Fusion",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 393
+    },
+    {
+      "brand": "Motorola",
+      "model": "Motorola Edge 50 Neo",
+      "screenResolution": "1200x2670",
+      "cssViewportWidth": 400,
+      "cssViewportHeight": 890,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Motorola",
+      "model": "Motorola Edge 40 Neo",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 402
+    },
+    {
+      "brand": "Motorola",
+      "model": "Motorola Razr 50 Ultra",
+      "screenResolution": "1080x2640",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 1006,
+      "dpr": 2.625,
+      "ppi": 413
+    },
+    {
+      "brand": "Motorola",
+      "model": "Motorola Razr 50",
+      "screenResolution": "1080x2640",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 1006,
+      "dpr": 2.625,
+      "ppi": 413
+    },
+    {
+      "brand": "Motorola",
+      "model": "Moto G85 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 395
+    },
+    {
+      "brand": "Motorola",
+      "model": "Moto G84 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 402
+    },
+    {
+      "brand": "Motorola",
+      "model": "Moto G64 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 405
+    },
+    {
+      "brand": "Motorola",
+      "model": "Moto G54 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 405
+    },
+    {
+      "brand": "Motorola",
+      "model": "Moto G45 5G",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 270
+    },
+    {
+      "brand": "Motorola",
+      "model": "Moto G35 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 392
+    },
+    {
+      "brand": "Motorola",
+      "model": "Moto G34 5G",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 270
+    },
+    {
+      "brand": "Motorola",
+      "model": "Moto G24 Power",
+      "screenResolution": "720x1612",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 806,
+      "dpr": 2.0,
+      "ppi": 269
+    },
+    {
+      "brand": "Motorola",
+      "model": "Moto G04s",
+      "screenResolution": "720x1612",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 806,
+      "dpr": 2.0,
+      "ppi": 269
+    },
+    {
+      "brand": "Motorola",
+      "model": "Moto G Stylus 5G (2024)",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 393
+    },
+    {
+      "brand": "Motorola",
+      "model": "Moto G Power 5G (2024)",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 393
+    },
+    {
+      "brand": "Nothing",
+      "model": "Nothing Phone (3a) Pro",
+      "screenResolution": "1080x2392",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 911,
+      "dpr": 2.625,
+      "ppi": 387
+    },
+    {
+      "brand": "Nothing",
+      "model": "Nothing Phone (3a)",
+      "screenResolution": "1080x2392",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 911,
+      "dpr": 2.625,
+      "ppi": 387
+    },
+    {
+      "brand": "Nothing",
+      "model": "Nothing Phone (2a) Plus",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 919,
+      "dpr": 2.625,
+      "ppi": 394
+    },
+    {
+      "brand": "Nothing",
+      "model": "Nothing Phone (2a)",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 919,
+      "dpr": 2.625,
+      "ppi": 394
+    },
+    {
+      "brand": "Nothing",
+      "model": "Nothing Phone (2)",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 919,
+      "dpr": 2.625,
+      "ppi": 394
+    },
+    {
+      "brand": "Nothing",
+      "model": "Nothing Phone (1)",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 402
+    },
+    {
+      "brand": "CMF",
+      "model": "CMF Phone 1",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 395
+    },
+    {
+      "brand": "Huawei",
+      "model": "Huawei Pura 70 Ultra",
+      "screenResolution": "1260x2844",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 948,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Huawei",
+      "model": "Huawei Pura 70 Pro",
+      "screenResolution": "1260x2844",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 948,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Huawei",
+      "model": "Huawei Pura 70",
+      "screenResolution": "1256x2760",
+      "cssViewportWidth": 419,
+      "cssViewportHeight": 920,
+      "dpr": 3.0,
+      "ppi": 460
+    },
+    {
+      "brand": "Huawei",
+      "model": "Huawei Mate 70 Pro+",
+      "screenResolution": "1316x2832",
+      "cssViewportWidth": 439,
+      "cssViewportHeight": 944,
+      "dpr": 3.0,
+      "ppi": 454
+    },
+    {
+      "brand": "Huawei",
+      "model": "Huawei Mate 60 Pro",
+      "screenResolution": "1260x2720",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 907,
+      "dpr": 3.0,
+      "ppi": 440
+    },
+    {
+      "brand": "Huawei",
+      "model": "Huawei Nova 13 Pro",
+      "screenResolution": "1224x2776",
+      "cssViewportWidth": 408,
+      "cssViewportHeight": 925,
+      "dpr": 3.0,
+      "ppi": 449
+    },
+    {
+      "brand": "Huawei",
+      "model": "Huawei Nova 12s",
+      "screenResolution": "1084x2412",
+      "cssViewportWidth": 394,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Honor",
+      "model": "Honor Magic 7 Pro",
+      "screenResolution": "1280x2800",
+      "cssViewportWidth": 427,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "Honor",
+      "model": "Honor Magic 6 Pro",
+      "screenResolution": "1280x2800",
+      "cssViewportWidth": 427,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "Honor",
+      "model": "Honor 200 Pro",
+      "screenResolution": "1224x2700",
+      "cssViewportWidth": 408,
+      "cssViewportHeight": 900,
+      "dpr": 3.0,
+      "ppi": 437
+    },
+    {
+      "brand": "Honor",
+      "model": "Honor 200",
+      "screenResolution": "1200x2664",
+      "cssViewportWidth": 400,
+      "cssViewportHeight": 888,
+      "dpr": 3.0,
+      "ppi": 436
+    },
+    {
+      "brand": "Honor",
+      "model": "Honor X9c",
+      "screenResolution": "1224x2700",
+      "cssViewportWidth": 408,
+      "cssViewportHeight": 900,
+      "dpr": 3.0,
+      "ppi": 437
+    },
+    {
+      "brand": "Honor",
+      "model": "Honor X9b",
+      "screenResolution": "1200x2652",
+      "cssViewportWidth": 400,
+      "cssViewportHeight": 884,
+      "dpr": 3.0,
+      "ppi": 429
+    },
+    {
+      "brand": "ASUS",
+      "model": "ASUS ROG Phone 9 Pro",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 388
+    },
+    {
+      "brand": "ASUS",
+      "model": "ASUS ROG Phone 8 Pro",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 388
+    },
+    {
+      "brand": "ASUS",
+      "model": "ASUS Zenfone 11 Ultra",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 388
+    },
+    {
+      "brand": "ASUS",
+      "model": "ASUS Zenfone 10",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 445
+    },
+    {
+      "brand": "Sony",
+      "model": "Sony Xperia 1 VI",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 396
+    },
+    {
+      "brand": "Sony",
+      "model": "Sony Xperia 1 V",
+      "screenResolution": "1644x3840",
+      "cssViewportWidth": 470,
+      "cssViewportHeight": 1097,
+      "dpr": 3.5,
+      "ppi": 643
+    },
+    {
+      "brand": "Sony",
+      "model": "Sony Xperia 10 VI",
+      "screenResolution": "1080x2520",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 960,
+      "dpr": 2.625,
+      "ppi": 449
+    },
+    {
+      "brand": "Tecno",
+      "model": "Tecno Camon 30 Pro 5G",
+      "screenResolution": "1080x2436",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 886,
+      "dpr": 2.75,
+      "ppi": 393
+    },
+    {
+      "brand": "Tecno",
+      "model": "Tecno Pova 6 Pro 5G",
+      "screenResolution": "1080x2436",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 886,
+      "dpr": 2.75,
+      "ppi": 393
+    },
+    {
+      "brand": "Tecno",
+      "model": "Tecno Spark 30C 5G",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 263
+    },
+    {
+      "brand": "Tecno",
+      "model": "Tecno Pop 9 5G",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 263
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix GT 20 Pro",
+      "screenResolution": "1080x2436",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 886,
+      "dpr": 2.75,
+      "ppi": 393
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix Note 40 Pro+ 5G",
+      "screenResolution": "1080x2436",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 886,
+      "dpr": 2.75,
+      "ppi": 393
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix Zero 40 5G",
+      "screenResolution": "1080x2436",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 886,
+      "dpr": 2.75,
+      "ppi": 393
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix Hot 50 5G",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 262
+    },
+    {
+      "brand": "Infinix",
+      "model": "Infinix Smart 9",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 262
+    },
+    {
+      "brand": "Lava",
+      "model": "Lava Agni 3 5G",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 439
+    },
+    {
+      "brand": "Lava",
+      "model": "Lava Blaze Curve 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Lava",
+      "model": "Lava O3 Pro",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 267
+    },
+    {
+      "brand": "HMD",
+      "model": "HMD Skyline",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 402
+    },
+    {
+      "brand": "Nokia",
+      "model": "Nokia G42 5G",
+      "screenResolution": "720x1612",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 806,
+      "dpr": 2.0,
+      "ppi": 269
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 7 Plus",
+      "screenResolution": "1080x1920",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 640,
+      "dpr": 3.0,
+      "ppi": 401
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 7",
+      "screenResolution": "750x1334",
+      "cssViewportWidth": 375,
+      "cssViewportHeight": 667,
+      "dpr": 2.0,
+      "ppi": 326
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 6s Plus",
+      "screenResolution": "1080x1920",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 640,
+      "dpr": 3.0,
+      "ppi": 401
+    },
+    {
+      "brand": "Apple",
+      "model": "iPhone 6s",
+      "screenResolution": "750x1334",
+      "cssViewportWidth": 375,
+      "cssViewportHeight": 667,
+      "dpr": 2.0,
+      "ppi": 326
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S10+",
+      "screenResolution": "1440x3040",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 869,
+      "dpr": 3.5,
+      "ppi": 522
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S10",
+      "screenResolution": "1440x3040",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 869,
+      "dpr": 3.5,
+      "ppi": 550
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S10e",
+      "screenResolution": "1080x2280",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 760,
+      "dpr": 3.0,
+      "ppi": 438
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S10 Lite",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 3.0,
+      "ppi": 394
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Note 10+",
+      "screenResolution": "1440x3040",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 869,
+      "dpr": 3.5,
+      "ppi": 498
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Note 10",
+      "screenResolution": "1080x2280",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 760,
+      "dpr": 3.0,
+      "ppi": 401
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Note 10 Lite",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 3.0,
+      "ppi": 394
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A73 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 393
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A72",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 394
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A71",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 393
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A52",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 407
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A51",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 405
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A50",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 403
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A33 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 411
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A32",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 411
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A23 5G",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 917,
+      "dpr": 2.625,
+      "ppi": 400
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A22 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 399
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A13",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 917,
+      "dpr": 2.625,
+      "ppi": 400
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A12",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 270
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A04s",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 270
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A04",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 270
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy A03s",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 270
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy M53 5G",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 917,
+      "dpr": 2.625,
+      "ppi": 394
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy M52 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 393
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy M51",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 393
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy M33 5G",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 917,
+      "dpr": 2.625,
+      "ppi": 400
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy M32",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 411
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy M31",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 403
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy M14 5G",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 917,
+      "dpr": 2.625,
+      "ppi": 400
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy M13",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 917,
+      "dpr": 2.625,
+      "ppi": 400
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy F54 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 393
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy F34 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 396
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy F23 5G",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 917,
+      "dpr": 2.625,
+      "ppi": 400
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy F14 5G",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 917,
+      "dpr": 2.625,
+      "ppi": 400
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold 4 (Main)",
+      "screenResolution": "1812x2176",
+      "cssViewportWidth": 604,
+      "cssViewportHeight": 725,
+      "dpr": 3.0,
+      "ppi": 373
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Z Fold 3 (Main)",
+      "screenResolution": "1768x2208",
+      "cssViewportWidth": 589,
+      "cssViewportHeight": 736,
+      "dpr": 3.0,
+      "ppi": 372
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip 4",
+      "screenResolution": "1080x2640",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 880,
+      "dpr": 3.0,
+      "ppi": 426
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy Z Flip 3",
+      "screenResolution": "1080x2640",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 880,
+      "dpr": 3.0,
+      "ppi": 426
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy XCover 7",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 917,
+      "dpr": 2.625,
+      "ppi": 400
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 5a 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 415
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 5",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 432
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 4a 5G",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 413
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 4a",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 2.625,
+      "ppi": 443
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 4 XL",
+      "screenResolution": "1440x3040",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 869,
+      "dpr": 3.5,
+      "ppi": 537
+    },
+    {
+      "brand": "Google",
+      "model": "Pixel 4",
+      "screenResolution": "1080x2280",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 869,
+      "dpr": 2.625,
+      "ppi": 444
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13 Ultra",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 522
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 12 Pro",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 521
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 12",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 3.0,
+      "ppi": 419
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 12T Pro",
+      "screenResolution": "1220x2712",
+      "cssViewportWidth": 407,
+      "cssViewportHeight": 904,
+      "dpr": 3.0,
+      "ppi": 446
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Xiaomi 11T Pro",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Mi 11 Ultra",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 515
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Mi 11X",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Xiaomi",
+      "model": "Mi 10T Pro",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 11 Pro+ 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 11 Pro",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 11S",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 409
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 11",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 409
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 10 Pro",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 10S",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 409
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 10",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 409
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 9 Pro",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi Note 8 Pro",
+      "screenResolution": "1080x2340",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 851,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi 12C",
+      "screenResolution": "720x1650",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 825,
+      "dpr": 2.0,
+      "ppi": 268
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi 11 Prime 5G",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 876,
+      "dpr": 2.75,
+      "ppi": 401
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi 10",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 405
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi 9A",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 269
+    },
+    {
+      "brand": "Redmi",
+      "model": "Redmi A2",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 269
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO F5 Pro",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 526
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO F4",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO F3",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO X5",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO X4 Pro 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO X3 Pro",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO M6 Pro 4G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO M5",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 876,
+      "dpr": 2.75,
+      "ppi": 401
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO M4 Pro",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 409
+    },
+    {
+      "brand": "POCO",
+      "model": "POCO C55",
+      "screenResolution": "720x1650",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 825,
+      "dpr": 2.0,
+      "ppi": 268
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 10R",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 919,
+      "dpr": 2.625,
+      "ppi": 394
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 9R",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 402
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 9RT",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 397
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 8T",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 402
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 8 Pro",
+      "screenResolution": "1440x3168",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 905,
+      "dpr": 3.5,
+      "ppi": 513
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 8",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 402
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 7T",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 402
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus 7 Pro",
+      "screenResolution": "1440x3120",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 891,
+      "dpr": 3.5,
+      "ppi": 516
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Nord 2T",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 409
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Nord 2",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 409
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Nord",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 408
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Nord CE 3",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 919,
+      "dpr": 2.625,
+      "ppi": 394
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Nord CE 2",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 2.625,
+      "ppi": 409
+    },
+    {
+      "brand": "OnePlus",
+      "model": "OnePlus Nord CE 2 Lite",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 919,
+      "dpr": 2.625,
+      "ppi": 401
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo X90 Pro",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo X80 Pro",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 517
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo V29",
+      "screenResolution": "1260x2800",
+      "cssViewportWidth": 420,
+      "cssViewportHeight": 933,
+      "dpr": 3.0,
+      "ppi": 453
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo V29e",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 388
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo V27 Pro",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 388
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo V27",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 388
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo V25 Pro",
+      "screenResolution": "1080x2376",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 864,
+      "dpr": 2.75,
+      "ppi": 398
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo T2 Pro 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 388
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo T2 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 413
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo T2x 5G",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 876,
+      "dpr": 2.75,
+      "ppi": 401
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo Y200 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo Y100 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 413
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo Y56 5G",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 876,
+      "dpr": 2.75,
+      "ppi": 401
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo Y36",
+      "screenResolution": "1080x2388",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 868,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo Y27",
+      "screenResolution": "1080x2388",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 868,
+      "dpr": 2.75,
+      "ppi": 395
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo Y17s",
+      "screenResolution": "720x1612",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 806,
+      "dpr": 2.0,
+      "ppi": 269
+    },
+    {
+      "brand": "Vivo",
+      "model": "Vivo Y02t",
+      "screenResolution": "720x1600",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 800,
+      "dpr": 2.0,
+      "ppi": 270
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO 11",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 518
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO 9 Pro",
+      "screenResolution": "1440x3200",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 914,
+      "dpr": 3.5,
+      "ppi": 518
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO 9T",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 388
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO Neo 7 Pro",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 388
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO Neo 7",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 388
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO Neo 6",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 398
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO Z7 Pro 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 388
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO Z7s 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 413
+    },
+    {
+      "brand": "iQOO",
+      "model": "iQOO Z6 Lite 5G",
+      "screenResolution": "1080x2408",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 876,
+      "dpr": 2.75,
+      "ppi": 401
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Find X7 Ultra",
+      "screenResolution": "1440x3168",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 905,
+      "dpr": 3.5,
+      "ppi": 510
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Find N3 (Main)",
+      "screenResolution": "2268x2440",
+      "cssViewportWidth": 756,
+      "cssViewportHeight": 813,
+      "dpr": 3.0,
+      "ppi": 426
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Find N3 Flip",
+      "screenResolution": "1080x2520",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 916,
+      "dpr": 2.75,
+      "ppi": 403
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Reno 11",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Reno 10 Pro+",
+      "screenResolution": "1240x2772",
+      "cssViewportWidth": 413,
+      "cssViewportHeight": 924,
+      "dpr": 3.0,
+      "ppi": 451
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Reno 10 Pro",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Reno 10",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO Reno 8T 5G",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO F25 Pro 5G",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO F23 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 392
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO A78 5G",
+      "screenResolution": "720x1612",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 806,
+      "dpr": 2.0,
+      "ppi": 269
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO A58",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 392
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO A38",
+      "screenResolution": "720x1612",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 806,
+      "dpr": 2.0,
+      "ppi": 269
+    },
+    {
+      "brand": "OPPO",
+      "model": "OPPO A18",
+      "screenResolution": "720x1612",
+      "cssViewportWidth": 360,
+      "cssViewportHeight": 806,
+      "dpr": 2.0,
+      "ppi": 269
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme GT 5 Pro",
+      "screenResolution": "1264x2780",
+      "cssViewportWidth": 421,
+      "cssViewportHeight": 927,
+      "dpr": 3.0,
+      "ppi": 450
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme GT 2 Pro",
+      "screenResolution": "1440x3216",
+      "cssViewportWidth": 411,
+      "cssViewportHeight": 919,
+      "dpr": 3.5,
+      "ppi": 526
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme GT Neo 3",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme 12 Pro 5G",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme 12 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 392
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme 11 Pro+ 5G",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme 11 Pro 5G",
+      "screenResolution": "1080x2412",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 877,
+      "dpr": 2.75,
+      "ppi": 394
+    },
+    {
+      "brand": "Realme",
+      "model": "Realme 11x 5G",
+      "screenResolution": "1080x2400",
+      "cssViewportWidth": 393,
+      "cssViewportHeight": 873,
+      "dpr": 2.75,
+      "ppi": 392
+    }
+  ]
+}
